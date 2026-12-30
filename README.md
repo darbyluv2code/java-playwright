@@ -1,5 +1,7 @@
 # Java Playwright: Master Web Test Automation
 
+**Updated to Java 27**
+
 [![Build Status](https://github.com/darbyluv2code/java-playwright/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/java-playwright/actions/workflows/build.yml)
 
 Source code for the course: [Java Playwright: Master Web Test Automation](https://www.luv2code.com/java-playwright-github)
